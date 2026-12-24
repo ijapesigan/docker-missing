@@ -5,7 +5,7 @@ scripts/github.txt, or .setup/scripts/project.R instead. -->
 
 # ijapesigan/missing
 
-Updated 2026-12-12 18:11:15 UTC.
+Updated 2026-12-24 09:41:59 UTC.
 
 <!-- badges: start -->
 [![Make Project](https://github.com/ijapesigan/docker-missing/actions/workflows/make.yml/badge.svg)](https://github.com/ijapesigan/docker-missing/actions/workflows/make.yml)
